@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "lab-ssh": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "C:/mcp/lab-ssh-mcp/src/index.js"
+      ],
+      "env": {
+        "LAB_SSH_USER": "estudiante",
+        "LAB_SUDO_PASSWORD": "${LAB_SUDO_PASSWORD}"
+      }
+    }
+  }
+}
